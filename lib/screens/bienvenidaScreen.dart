@@ -93,11 +93,6 @@ class BienvenidaScreen extends StatelessWidget {
   }
 
   void _irAAuth(BuildContext context, bool registro) {
-    Navigator.push(
-      context,
-      MaterialPageRoute(
-        builder: (_) => AuthScreen(iniciarEnRegistro: registro),
-      ),
-    );
+    Navigator.pushNamed(context, registro ? '/registro' : '/login');
   }
 }

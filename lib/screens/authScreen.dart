@@ -97,10 +97,7 @@ class _AuthScreenState extends State<AuthScreen> {
             ElevatedButton(
               style: AppTheme.botonPrimario,
               onPressed: () {
-                Navigator.pushReplacement(
-                  context,
-                  MaterialPageRoute(builder: (_) => const CatalogoScreen()),
-                );
+                Navigator.pushReplacementNamed(context, '/catalogo');
               },
               child: Text(_esRegistro ? 'Registrarme' : 'Ingresar'),
             ),
