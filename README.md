@@ -5,7 +5,7 @@ Proyecto desarrollado en **Flutter** enfocado en el diseño de interfaz gráfica
 ## Flujo de pantallas
 1. **Bienvenida (`bienvenidaScreen.dart`):** Pantalla inicial con fondo cinematográfico, presentación de la app y botones de acceso (*Comenzar* e *Iniciar sesión*).
 2. **Autenticación (`authScreen.dart`):** Formularios de inicio de sesión y registro con selector de pestañas e inputs estilizados.
-3. **Catálogo (`catalogoScreen.dart`):** *(En construcción)* Vista principal con películas agrupadas por categorías y scroll horizontal/vertical.
+3. **Catálogo (`catalogoScreen.dart`):** Vista principal con películas agrupadas por categorías y scroll horizontal/vertical.
 4. **Reproductor (`reproductorScreen.dart`):** *(Pendiente)* Interfaz simulada de reproducción con controles y menú de ajustes.
 
 ## Estructura del proyecto
