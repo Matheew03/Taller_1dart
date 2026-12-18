@@ -4,14 +4,14 @@ import 'package:taller_1/screens/bienvenidaScreen.dart';
 import 'package:taller_1/screens/catalogoScreen.dart';
 // import 'package:taller_1/screens/reproductorScreen.dart';
 import 'package:taller_1/theme/appTheme.dart';
- 
+
 void main() {
   runApp(const VesperaApp());
 }
 
 class VesperaApp extends StatelessWidget {
   const VesperaApp({super.key});
- 
+
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
