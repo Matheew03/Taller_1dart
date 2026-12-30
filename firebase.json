@@ -1,0 +1,23 @@
+{
+  "flutter": {
+    "platforms": {
+      "android": {
+        "default": {
+          "projectId": "vespera-streaming",
+          "appId": "1:1000302082650:android:b76a746563bd5957daf663",
+          "fileOutput": "android/app/google-services.json"
+        }
+      },
+      "dart": {
+        "lib/firebase_options.dart": {
+          "projectId": "vespera-streaming",
+          "configurations": {
+            "android": "1:1000302082650:android:b76a746563bd5957daf663",
+            "web": "1:1000302082650:web:b21f24ec7a2c2e10daf663",
+            "windows": "1:1000302082650:web:fd5f6eba5c9fbbccdaf663"
+          }
+        }
+      }
+    }
+  }
+}

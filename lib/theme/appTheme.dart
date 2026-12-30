@@ -42,8 +42,8 @@ class AppTheme {
   static final ButtonStyle botonSecundario = OutlinedButton.styleFrom(
     foregroundColor: Colors.white,
     minimumSize: const Size(double.infinity, 52),
-    side: BorderSide(color: Colors.white.withOpacity(0.25)),
-    backgroundColor: tarjeta.withOpacity(0.75),
+    side: BorderSide(color: Colors.white.withValues(alpha: 0.25)),
+    backgroundColor: tarjeta.withValues(alpha: 0.75),
     shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(14)),
     textStyle: const TextStyle(fontSize: 16, fontWeight: FontWeight.w600),
   );
