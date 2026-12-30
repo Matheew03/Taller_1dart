@@ -103,12 +103,3 @@ Por seguridad (repositorio público), estos 2 archivos locales están incluidos 
      flutter run
      ```
 
-## Flujo de prueba sugerido
-
-1. Abrir `/catalogo` sin sesión y verificar que redirige a la pantalla de bienvenida.
-2. Crear una cuenta o iniciar sesión.
-3. Si es la primera vez con la base vacía, habilitar temporalmente escritura en `peliculas` en Firestore Rules, pulsar **Cargar catálogo inicial** y volver a cerrar `allow write: if false;`.
-4. Probar el buscador, navegar a una categoría con *Ver todo* (flecha de regreso) y marcar favoritos en **Mi lista**.
-5. Abrir una película, verificar la portada antes de pulsar *Play*, probar controles (`±10s`, barra, volumen, velocidad) y el botón **Ver tráiler oficial en YouTube**.
-6. Volver al catálogo para confirmar que aparece en **Continuar viendo** con progreso guardado y reanudar donde quedó.
-7. Revisar **Mi perfil** y probar **Cerrar sesión**.
