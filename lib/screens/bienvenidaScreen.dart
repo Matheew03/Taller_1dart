@@ -1,5 +1,4 @@
 import 'package:flutter/material.dart';
-import 'package:taller_1/screens/authScreen.dart';
 import 'package:taller_1/theme/appTheme.dart';
 
 /// Pantalla 1: Bienvenida.
@@ -17,7 +16,7 @@ class BienvenidaScreen extends StatelessWidget {
             child: Image.network(
               'https://images.unsplash.com/photo-1536440136628-849c177e76a1?auto=format&fit=crop&w=1000&q=80',
               fit: BoxFit.cover,
-              errorBuilder: (_, __, ___) => Container(color: AppTheme.tarjeta),
+              errorBuilder: (_, _, _) => Container(color: AppTheme.tarjeta),
             ),
           ),
           // Degradado oscuro inferior
@@ -27,7 +26,10 @@ class BienvenidaScreen extends StatelessWidget {
                 gradient: LinearGradient(
                   begin: Alignment.topCenter,
                   end: Alignment.bottomCenter,
-                  colors: [AppTheme.fondo.withOpacity(0.4), AppTheme.fondo],
+                  colors: [
+                    AppTheme.fondo.withValues(alpha: 0.4),
+                    AppTheme.fondo,
+                  ],
                   stops: const [0.3, 0.9],
                 ),
               ),
@@ -85,7 +87,7 @@ class BienvenidaScreen extends StatelessWidget {
         ),
         Chip(
           label: const Text('4K Dolby Vision', style: TextStyle(fontSize: 11)),
-          backgroundColor: AppTheme.tarjeta.withOpacity(0.8),
+          backgroundColor: AppTheme.tarjeta.withValues(alpha: 0.8),
           side: BorderSide.none,
         ),
       ],
